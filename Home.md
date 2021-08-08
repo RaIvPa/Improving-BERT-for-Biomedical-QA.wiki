@@ -1,1 +1,1 @@
-Welcome to the homepage of this project! In this wiki, you will find logbook entries to do with the experimentation process of this project.
+Welcome to the homepage of this project! In this wiki, you will find logbook entries to do with the experimentation process of this project. Unless otherwise stated, participants of weekly meetings are Ivan Paras and Diego Molla-Aliod.
