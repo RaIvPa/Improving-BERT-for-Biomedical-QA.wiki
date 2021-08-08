@@ -13,3 +13,5 @@
 ## Action Items
 * Complete Huggingface course
 * Try to establish a BERT base model implementation for sentence classification
+
+## Supervisor Signature:
