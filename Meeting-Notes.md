@@ -1,1 +1,0 @@
-This sidebar is for meeting notes.
