@@ -1,0 +1,9 @@
+# Meeting Notes
+## [Week 1 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-1-Meeting-Notes:-27-July-2021)
+## [Week 2 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-2-Meeting-Notes:-3-August-2021)
+## [Week 3 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-3-Meeting-Notes:-13-August-2021)
+
+# Huggingface Course Notes
+## [Huggingface Course Chapter 1](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Chapter-1:-July-29-2021)
+## [Huggingface Course Chapter 2](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Chapter-2:-July-30-2021)
+## [Huggingface Course Chapter 3](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Chapter-3:-August-2-2021)
