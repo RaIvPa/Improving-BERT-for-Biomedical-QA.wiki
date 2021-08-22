@@ -3,7 +3,7 @@
 * Clarifying whether ROUGE-2 is the correct metric to use for this project
 * Determining next steps
 
-#Meeting Notes
+# Meeting Notes
  
 * Constantly commit Colab code to GitHub
 * So that test data is available, use task 8b dataset instead of 9b
@@ -19,7 +19,7 @@
 * Cosine similarity doesn’t need label
 * Train using logistic/linear then test with cosine similarity(?)
 
-#Action Items
+# Action Items
 
 * Revise timeline
   * Milestones as project columns
