@@ -1,7 +1,7 @@
 # Agenda
-*     Reporting on progression in BERT base model implementation for BioASQ sentence classification
-*     Clarifying whether ROUGE-2 is the correct metric to use for this project
-*     Determining next steps
+* Reporting on progression in BERT base model implementation for BioASQ sentence classification
+* Clarifying whether ROUGE-2 is the correct metric to use for this project
+* Determining next steps
 
 #Meeting Notes
  
