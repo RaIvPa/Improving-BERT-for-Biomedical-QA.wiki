@@ -9,10 +9,13 @@
 
 # Results from different modifications
 
-* ROUGE-2 F1 score: 0.15 - different ROUGE metric library
-* ROUGE-2 F1 score: 0.17 - with absolute functions in ranking function
-* ROUGE-2 F1 score: 0.20 - without absolute functions in ranking function
-* ROUGE-2 F1 score: 0.21 - without absolute functions in ranking function, using meansquarederror loss function due to learning that BERT base model had a linear head
+
+| ROUGE-2 F1 score | Modifications |
+| --------------- | --------------- |
+| 0.15 | Different ROUGE metric library
+| 0.17 | With absolute functions in snippet ranking function
+| 0.20 | Without absolute functions in snippet ranking function
+| 0.21 | Without absolute functions in snippet ranking function, using meansquarederror loss function due to learning that BERT base model had a linear head
 
 * ROUGE-2 F1 score: 0.21 - without absolute functions, meansquarederror loss, 8 epochs (5th and 8th epoch not recorded)
   * Epoch 1/8 [12:39<1:28:33, 759.09s/epoch, loss=0.218, accuracy=0.5, val_loss=0.231, val_accuracy=0.338]
