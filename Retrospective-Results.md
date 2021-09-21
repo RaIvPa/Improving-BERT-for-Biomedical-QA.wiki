@@ -1,22 +1,10 @@
 # Initial implementation runs for different regression training approaches
 
-## Linear Regression - BERT base model (with only training data)
 
-* 479/479 batches - 1 epoch
-
-* loss: 4.4516
-
-* accuracy: 0.5377
-
-
-
-## Logistic Regression - BERT base model (with only training data)
-
-* 479/479 batches - 1 epoch
-
-* loss: 0.6272
-
-* accuracy: 0.6929
+| Linear Regression - BERT base model (with only training data)  | Logistic Regression - BERT base model (with only training data) |
+| ------------- | ------------- |
+| Loss: 4.4516  | Loss: 0.6272  |
+| Accuracy: 0.5377  | Accuracy: 0.6929  |
 
 
 # Results from different modifications
