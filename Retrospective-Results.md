@@ -43,8 +43,8 @@
   * 'rouge-2': {'f': 0.21250581779686245, 'p': 0.17071891392531494, 'r': 0.3647887152263259}}
   * loss=0.207, accuracy=0.5, val_loss=0.214, val_accuracy=0.657
 
-# BioASQ 8b test batch results
+# BioASQ 8b test batch results 
 
-* Test batch 1
+* Test batch 1: 21/09/2021
   * ROUGE-2: 0.5985
   * ROUGE-SU4: 0.6077
