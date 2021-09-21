@@ -45,6 +45,9 @@
 
 # BioASQ 8b test batch results 
 
-## Test batch 1: 21/09/2021
+## Test batch 1: 20/09/2021
   * ROUGE-2: 0.5985
   * ROUGE-SU4: 0.6077
+## Test batch 2: 21/09/2021
+  * ROUGE-2: 0.5544 
+  * ROUGE-SU4: 0.5626
