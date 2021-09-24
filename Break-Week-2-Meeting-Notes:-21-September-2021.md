@@ -20,3 +20,10 @@
   * Send forum post to BioASQ forum
 * Begin experiments on BioBERT and PubMedBERT
    
+
+# Reflection
+This week was quite productive due to the fact that I implemented the 43 folders method, as suggested by Diego. It was quite surprising to see that the my system's scores provided by BioASQ Oracle were the highest for test batch 1 and one of the highest for test batches 2 and 3. However, it was disappointing and confusing to see that the scores were lowered for some unknown reason when I submitted my results into the Oracle database. I'm not too disappointed by the results, as those came from a system which used the BERT base model. Biomedical-specialised BERT variants should produce better results.
+
+As the weeks go by, I realise that I am behind schedule and that I may need to do two biomedical BERT variants a week to catch up to my schedule. However, the buffer weeks compensated for the delays in schedule that I've experienced so far, so I just need to ensure that I stick to the schedule from now on. I also have the contingencies which I had planned in case I did not have enough time to experiment on all the intended BERT variants, such as excluding RoBERTa, DistilBERT and so on from the experimentation process.
+
+I am uncertain as to whether I am actually changing the classification head's activation function. Despite the different results in loss and accuracy, there seems to be negligible difference in the actual ROUGE results. Furthermore, the differences in the way that the linear and sigmoid activations work may cause one activation to be more reliable than the other for ALL the models I am to experiment on. Perhaps I will need to perform more research on the inner workings of the BERT models and their relationship with both activations. 
