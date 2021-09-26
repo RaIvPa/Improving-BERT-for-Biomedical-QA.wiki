@@ -7,6 +7,7 @@
 ## [Week 6 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-6-Meeting-Notes:-31-August-2021)
 ## [Week 7 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-7-Meeting-Notes:-7-September-2021)
 ## [Break Week 1 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Break-Week-1-Meeting-Notes:-14-September-2021)
+## [Break Week 2 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Break-Week-2-Meeting-Notes:-21-September-2021)
 
 # Results
 
