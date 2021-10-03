@@ -1,0 +1,12 @@
+#Chapter 1
+Chapter 1 of the Huggingface Course seemed simple enough. It introduced the concept of Transformers and demonstrated its applications. I found it interesting to use the pipeline API myself and see what results pre-trained BERT models would provide. I mainly focused on using the sentiment classification API application, since that was similar to what I was going to use for question answering (sequence classification).
+
+# Chapter 2
+
+Chapter 2 of the course talked about pre-processing data and model processing. The certain aspects of the pre-processing stage were familiar to me due to my previous experience with genetic algorithms, making the learning experience smoother. These were concepts such as converting strings into different datatypes for compatibility with the AI model in question, performing operations on datasets and so on. However, other aspects of the pre-processing stage were foreign to me, such as the idea of tokenisation and input IDs. It took a while for me to understand, but I believe I now have a clear grasp on the stage as a whole.
+
+Model processing was completely foreign to me when I first started the section. The ideas of things such as batching, padding and truncation were not included in my past experience with genetic algorithms, so the learning process for this section was more time-consuming, albeit not much more so. The background information from the previous section of pre-processing provided me with a general understanding of input IDs and tokenised data, allowing me to make connections between pre-processing and things like padding, attention masks and so on.
+
+# Chapter 3
+
+Chapter 3 discussed the model fine-tuning process, wrapping the content of the previous chapters into one whole process. The concept of model fitting was not as foreign to me, as it is similar to the training process of genetic algorithms in the sense that multiple combinations of information (e.g. binary genes or node weights) are evaluated to see if a certain combination can provide quality output for given inputs. However, I was not as familiar with implementing loss, as I initially thought that I would have to implement loss functions from scratch. Thankfully, the chapter had shown me an example of implementing sparse categorical cross-entropy loss, allowing me to learn how loss functions are implemented in the process of coding model fitting.
