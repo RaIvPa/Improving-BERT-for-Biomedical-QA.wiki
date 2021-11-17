@@ -1,6 +1,6 @@
 # Meeting Agenda
 * Reporting on F1 results for test batches
- * Discussing how I found the right scores
+  * Discussing how I found the right scores
 * Reporting on project proposal for Gadi
 * Asking about keeping my data in oe7 Gadi project directory for the sake of convenience
 * Asking about whether I should still ask for F1 scores from BioASQ
