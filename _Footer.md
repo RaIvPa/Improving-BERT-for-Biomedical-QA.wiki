@@ -15,6 +15,8 @@
 ## [Week 12 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-8-Meeting-Notes:-26-October-2021)
 ## [Week 13 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-8-Meeting-Notes:-2-November-2021)
 
+# Weekly Notes
+
 # Results
 
 ## [Retrospective Results](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Retrospective-Results)
