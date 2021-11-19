@@ -15,14 +15,17 @@
 ## [Week 12 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-8-Meeting-Notes:-26-October-2021)
 ## [Week 13 Meeting Notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-8-Meeting-Notes:-2-November-2021)
 
-# Weekly Notes
-
 # Results
 
 ## [Retrospective Results](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Retrospective-Results)
 
-# Huggingface Course Notes (Week 1)
-## [Huggingface Course Chapter 1](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Chapter-1:-July-29-2021)
-## [Huggingface Course Chapter 2](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Chapter-2:-July-30-2021)
-## [Huggingface Course Chapter 3](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Chapter-3:-August-2-2021)
-## [Huggingface Course Reflection](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Reflection)
+# Weekly Notes
+
+## Huggingface Course Notes (Week 1)
+### [Huggingface Course Chapter 1](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Chapter-1:-July-29-2021)
+### [Huggingface Course Chapter 2](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Chapter-2:-July-30-2021)
+### [Huggingface Course Chapter 3](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Chapter-3:-August-2-2021)
+### [Huggingface Course Reflection](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Reflection)
+
+# Week 2
+### [BERT base model implementation with BioASQ data preprocessing](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-2:-6-August-2021---BERT-baseline-implementation-for-sentence-classification-notes)
