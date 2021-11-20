@@ -27,5 +27,5 @@
 ### [Huggingface Course Chapter 3](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Chapter-3:-August-2-2021)
 ### [Huggingface Course Reflection](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Huggingface-Course-Reflection)
 
-# Week 2
+## Week 2
 ### [BERT base model implementation with BioASQ data preprocessing](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-2:-6-August-2021---BERT-baseline-implementation-for-sentence-classification-notes)
