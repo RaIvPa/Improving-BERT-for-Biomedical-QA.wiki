@@ -29,3 +29,6 @@
 
 ## Week 2
 ### [BERT base model implementation with BioASQ data preprocessing](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-2:-6-August-2021---BERT-baseline-implementation-for-sentence-classification-notes)
+
+## Week 3
+### [Notes on organisation](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-3:-11-August-2021-%7C-Inability-to-organise-myself)
