@@ -32,3 +32,6 @@
 
 ## Week 3
 ### [Notes on organisation](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-3:-11-August-2021-%7C-Inability-to-organise-myself)
+
+## Week 4
+### [Timelines revision](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-4-19-August-2021-%7C-Timeline-revision-and-milestones)
