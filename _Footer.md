@@ -35,3 +35,5 @@
 
 ## Week 4
 ### [Timelines revision](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-4-19-August-2021-%7C-Timeline-revision-and-milestones)
+
+### [Work-related anxiety](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-4-20-August-2021-%7C-Work-related-anxiety-and-coping-techniques)
