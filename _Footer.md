@@ -37,3 +37,13 @@
 ### [Timelines revision](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-4-19-August-2021-%7C-Timeline-revision-and-milestones)
 
 ### [Work-related anxiety](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-4-20-August-2021-%7C-Work-related-anxiety-and-coping-techniques)
+
+## Week 5
+### [Notes on linear and logistic activations implementation](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-5-27-August-2021-%7C-Linear-and-logistic-regression-training-implementation-and-issues)
+
+### [Validation dataset implementation](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-5-29-August-2021-%7C-Validation-dataset-implementation)
+
+## Week 6
+### [Top-3 summarisation implementation](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-6-3-September-2021-%7C-Top-3-summarisation-implementation)
+
+### [Top-3 summarisation implementation cont.](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-6-4-September-2021-%7C-Top-3-summarisation-implementation-cont.)
