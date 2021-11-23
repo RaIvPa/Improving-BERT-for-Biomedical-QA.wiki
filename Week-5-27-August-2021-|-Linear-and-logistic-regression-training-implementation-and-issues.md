@@ -3,10 +3,10 @@
 * Knowledge is that base model has sigmoid activation by default
   * Will attempt to perform preliminary experiments on it before changing its activation to linear
   * Loss function is Sparse Categorical Cross-entropy
-* Performing prelim experiment with sigmoid activation seems to produce good accuracy
+* Performing prelim experiment with sigmoid activation seems to produce good accuracy; only with training data
   * ~0.70 accuracy
   * Downside: ~0.60 loss
-* Changing to linear activation
+* Changing to linear activation; only with training data
   * Change seems to lower accuracy and raise loss beyond 1 (error?)
   * Loss function is Mean Squared Error
   * Accuracy is ~0.50; inferior compared to the sigmoid activation results
