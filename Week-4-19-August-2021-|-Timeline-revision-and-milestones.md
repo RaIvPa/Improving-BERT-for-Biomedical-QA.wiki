@@ -1,1 +1,28 @@
 # Notes
+- Week 5
+	- BERT base model metrics
+	- Determining how to apply linear training to base model
+	- Determining how to apply logistic training to base model
+	- Implementing cosine similarity into the experimentation process
+- Week 6
+	- Determine Gadi job request process
+	- Learn Gadi UI
+	- Test Gadi usage with un/trained BERT base model
+- Week 7
+	- ClinicalBERT experiments
+- Break week 1
+	- BioBERT experiments
+- Break week 2
+	- BioMedBERT experiments
+- Week 8
+	- ConvBERT experiments
+	- DistilBERT experiments
+- Week 9
+	- RoBERTa experiments
+	- Overall evaluation
+	- Revision of experimentation process
+- Week 10
+	- Further experiments OR
+	- Final thesis reports revisions and additions
+- Week 11-13
+	- Week buffers
