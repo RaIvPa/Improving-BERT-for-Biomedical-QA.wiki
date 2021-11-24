@@ -1,25 +1,18 @@
 # Notes
 
-Current Submission	0.5985
-
-MQ-3	0.5789
-
-MQ-2	0.5671
-
-MQ-4	0.5401
-
-MQ-1	0.5322
-
-MQ-5	0.4616
-bio-answerfinder	0.4515
-KoreaUniv-DMIS-1	0.2326	0.2509
-KoreaUniv-DMIS-5	0.196	0.2019
-KoreaUniv-DMIS-4	0.1957	0.2021
-NCU-IISR_1	0.1699	0.1735
-pa-base	0.104	0.1036
-pa	0.104	0.1036
-AUEB-System1	0.0944	0.0978
-BJUTNLPGroup	0.0794	0.0633
-AUEB-System5	0.0595	0.0659
-AUEB-System3	0.0563	0.0636
-AUEB-System4	0.0163	0.0246
+| System name  | ROUGE-2 Score |
+| ------------- | ------------- |
+| My system  | 0.5985  |
+| MQ-3 | 0.5789  |
+| MQ-2 | 0.5671  |
+| MQ-4 | 0.5401  |
+| MQ-1 | 0.5322  |
+| MQ-5 | 0.4616  |
+| bio-answerfinder | 0.4515  |
+| KoreaUniv-DMIS-1 | 0.2326  |
+| KoreaUniv-DMIS-5 | 0.196  |
+| KoreaUniv-DMIS-4 | 0.1957  |
+| NCU-IISR_1 | 0.1699  |
+| pa-base | 0.104  |
+| pa | 0.104  |
+| AUEB-System1 | 0.0944  |
