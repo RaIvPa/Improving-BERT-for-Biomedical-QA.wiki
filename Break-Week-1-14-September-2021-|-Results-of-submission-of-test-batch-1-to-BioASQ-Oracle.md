@@ -16,3 +16,6 @@
 | pa-base | 0.104  |
 | pa | 0.104  |
 | AUEB-System1 | 0.0944  |
+
+* System shows the highest score out of all the systems
+* Does "ROUGE-2 score" mean F1 score?
