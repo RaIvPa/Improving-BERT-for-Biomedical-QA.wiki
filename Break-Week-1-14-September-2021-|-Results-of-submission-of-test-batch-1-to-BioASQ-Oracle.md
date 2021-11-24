@@ -1,12 +1,12 @@
 # Notes
 
-Current Submission	0.5985	0.6077
-MQ-3	0.5789	0.5834
-MQ-2	0.5671	0.5732
-MQ-4	0.5401	0.5492
-MQ-1	0.5322	0.5412
-MQ-5	0.4616	0.474
-bio-answerfinder	0.4515	0.4543
+Current Submission	0.5985
+MQ-3	0.5789
+MQ-2	0.5671
+MQ-4	0.5401
+MQ-1	0.5322
+MQ-5	0.4616
+bio-answerfinder	0.4515
 KoreaUniv-DMIS-1	0.2326	0.2509
 KoreaUniv-DMIS-5	0.196	0.2019
 KoreaUniv-DMIS-4	0.1957	0.2021
