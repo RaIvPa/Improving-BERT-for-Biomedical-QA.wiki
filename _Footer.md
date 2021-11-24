@@ -31,7 +31,8 @@
 ### [BERT base model implementation with BioASQ data preprocessing](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-2:-6-August-2021---BERT-baseline-implementation-for-sentence-classification-notes)
 
 ## Week 3
-### [Notes on organisation](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-3:-11-August-2021-%7C-Inability-to-organise-myself)
+### [Notes on organisation](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-3:-13-August-2021-%7C-Inability-to-organise-myself)
+### [Fitting function implementation notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-3:-14-August-2021-%7C-Fitting-function-implementation-notes)
 
 ## Week 4
 ### [Timelines revision](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-4-19-August-2021-%7C-Timeline-revision-and-milestones)
@@ -47,3 +48,38 @@
 ### [Top-3 summarisation implementation](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-6-3-September-2021-%7C-Top-3-summarisation-implementation)
 
 ### [Top-3 summarisation implementation cont.](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-6-4-September-2021-%7C-Top-3-summarisation-implementation-cont.)
+
+## Week 7
+###  [JSON file creation implementation](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-7-9-September-2021-%7C-JSON-file-creation-implementation)
+### [Removing absolute functions and the changes observed](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-7-11-September-2021-%7C-Removing-absolute-functions-and-the-changes-observed)
+
+## Break Week 1
+### [Results of submission of test batch 1 to BioASQ Oracle](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Break-Week-1-14-September-2021-%7C-Results-of-submission-of-test-batch-1-to-BioASQ-Oracle)
+### [Implementation of logistic linear interchangeable head](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Break-Week-1-16-September-2021-%7C-Implementation-of-logistic-linear-interchangeable-head)
+
+## Break Week 2
+### [Gadi learning](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Break-Week-2-23-September-2021-%7C-Gadi-learning)
+### [Cosine similarity implementation notes](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Break-Week-2-25-September-2021-%7C-Cosine-similarity-implementation-notes)
+
+## Week 8
+### [Cosine similarity implementation debugging](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-8-29-September-2021-%7C-Cosine-similarity-implementation-debugging)
+### [Notes on activation implementation in BioBERT](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-8-1-October-2021-%7C-Notes-on-activation-implementation-in-BioBERT)
+
+## Week 9
+### [Evaluation implementation and ROUGE discrepancies](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-9-7-October-2021-%7C-Evaluation-implementation-and-ROUGE-discrepancies)
+### [Implementation of BioBERT with different activation functions](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-9-9-October-2021-%7C-Implementation-of-BioBERT-with-different-activation-functions)
+
+## Week 10
+### [F1 results for test batches](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-10-16-October-2021-%7C-F1-results-for-test-batches-and-misc.-notes)
+
+## Week 11
+### [Report outline and plans for each section](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-11-21-October-2021-%7C-Report-outline-and-plans-for-each-section)
+### [Cosine similarity issues and resolutions](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-11-24-October-2021-%7C-Cosine-similarity-issues-and-resolutions)
+
+## Week 12
+### [Experimentation Results](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-12-26-October-2021-%7C-Experimentation-Results)
+### [Notes on results and trends between them](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-12-26-October-2021-%7C-Notes-on-results-and-trends-between-them)
+
+## Week 13
+### []()
+### []()
