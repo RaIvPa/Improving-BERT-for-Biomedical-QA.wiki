@@ -70,16 +70,16 @@
 ### [Implementation of BioBERT with different activation functions](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-9-9-October-2021-%7C-Implementation-of-BioBERT-with-different-activation-functions)
 
 ## Week 10
-### [F1 results for test batches](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-10-16-October-2021-%7C-F1-results-for-test-batches-and-misc.-notes)
+### [F1 results for test batches in BioASQ Oracle](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-10-16-October-2021-%7C-F1-results-for-test-batches-and-misc.-notes)
 
 ## Week 11
 ### [Report outline and plans for each section](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-11-21-October-2021-%7C-Report-outline-and-plans-for-each-section)
 ### [Cosine similarity issues and resolutions](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-11-24-October-2021-%7C-Cosine-similarity-issues-and-resolutions)
 
 ## Week 12
-### [Experimentation Results](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-12-26-October-2021-%7C-Experimentation-Results)
-### [Notes on results and trends between them](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-12-26-October-2021-%7C-Notes-on-results-and-trends-between-them)
+### [Experimentation Results for Test Batch 1](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-12-28-October-2021-%7C-Experimentation-Results-for-Test-Batch-1)
+### [Notes on TB1 results and trends between them](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-12-28-October-2021-%7C-Notes-on-results-and-trends-between-them)
 
 ## Week 13
-### []()
-### []()
+### [Results for Test Batches 2 to 5](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batches-2-to-5)
+### [Final Remarks and Reflection](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Final-words-Reflection-for-the-whole-year)
