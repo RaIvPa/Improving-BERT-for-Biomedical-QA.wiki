@@ -5,7 +5,7 @@
   * Initially thought it was this: https://huggingface.co/transformers/model_doc/auto.html
 * Architecture of the model has a classifier Dense layer that has no activations
   * Layer activation can be changed by setting it to one of the tf.keras.activations modules
-  * model.classifier.activation = <insert activation here>
+  * model.classifier.activation = (insert activation here)
 * Implementing sigmoid activation into classifier
   * Successfully executes
   * Results
