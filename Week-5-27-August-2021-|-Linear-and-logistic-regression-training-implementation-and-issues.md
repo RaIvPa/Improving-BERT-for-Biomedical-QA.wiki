@@ -16,7 +16,7 @@
     * Error in knowledge that the activation was actually sigmoid?
 * Determining how to change the activation to sigmoid
   * Attempting to change activation of classifier to sigmoid
-    * Causes errors during the fitting process
+    * Cannot find classifier within model that matches to documentation
   * Attempting to create a new classifier
     * Causes errors during the fitting process
     * New classifier might not be compatible with the fitting function
