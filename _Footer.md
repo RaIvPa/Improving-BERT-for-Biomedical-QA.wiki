@@ -80,5 +80,8 @@
 ### [Notes on TB1 results and trends between them](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-12-28-October-2021-%7C-Notes-on-results-and-trends-between-them)
 
 ## Week 13
-### [Results for Test Batches 2 to 5](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batches-2-to-5)
+### [Results for Test Batch 2](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-2)
+### [Results for Test Batch 3](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-3)
+### [Results for Test Batch 4](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-4)
+### [Results for Test Batch 5](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-5)
 ### [Final Remarks and Reflection](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Final-words-Reflection-for-the-whole-year)
