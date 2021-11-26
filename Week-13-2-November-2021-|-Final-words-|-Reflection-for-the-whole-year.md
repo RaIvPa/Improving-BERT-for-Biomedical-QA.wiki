@@ -5,4 +5,4 @@ One big lesson I've learned and need to continue learning is to prevent myself f
 Research is strenuous and far more time-consuming than I initially thought. It involves huge amounts of information and the capability and character to process, analyse and evaluate it. Despite this, however, it is also very rewarding. A year of undertaking this study has given me wisdom and knowledge both academically and personally. The lessons I've learned from this year are lessons that go beyond the academic field, ones that I can apply in many other aspects of my life.
 
 
-- Raphael Ivan Paras
+Raphael Ivan Paras
