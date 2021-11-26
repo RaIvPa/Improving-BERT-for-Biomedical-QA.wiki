@@ -1,4 +1,4 @@
-Welcome to the homepage of this project! In this wiki, you will find logbook entries to do with the development and experimentation process of this project. Pages contain a mix of notes and "logging" as I perform certain tasks. The sections below contain the various pages that describe, explain or otherwise portray certain aspects of the project.
+Welcome to the homepage of this project! In this wiki, you will find logbook entries to do with the development and experimentation process of this project. The logbook's pages contain a mix of notes and "logging" as I perform certain tasks and can be found in the footer section of this page. The sections below contain the various pages that describe, explain or otherwise portray certain aspects of the project.
 
 # Meeting notes
 This section entails the weekly meeting notes that I undertook to report and discuss my project's progress. There are 15 weeks in total. Unless otherwise stated, the participants of weekly meetings are Ivan Paras and Diego Molla-Aliod.
