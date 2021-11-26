@@ -74,7 +74,6 @@
 
 ## Week 11
 ### [Report outline and plans for each section](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-11-21-October-2021-%7C-Report-outline-and-plans-for-each-section)
-### [Cosine similarity issues and resolutions](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-11-24-October-2021-%7C-Cosine-similarity-issues-and-resolutions)
 
 ## Week 12
 ### [Experimentation Results for Test Batch 1](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-12-28-October-2021-%7C-Experimentation-Results-for-Test-Batch-1)
