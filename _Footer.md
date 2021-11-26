@@ -19,10 +19,10 @@
 
 ## [Retrospective Results](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Retrospective-Results)
 ## [Results for Test Batch 1](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-12-28-October-2021-%7C-Experimentation-Results-for-Test-Batch-1)
-### [Results for Test Batch 2](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-2)
-### [Results for Test Batch 3](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-3)
-### [Results for Test Batch 4](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-4)
-### [Results for Test Batch 5](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-5)
+## [Results for Test Batch 2](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-2)
+## [Results for Test Batch 3](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-3)
+## [Results for Test Batch 4](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-4)
+## [Results for Test Batch 5](https://github.com/RaIvPa/Improving-BERT-for-Biomedical-QA/wiki/Week-13-2-November-2021-%7C-Results-for-Test-Batch-5)
 
 # Weekly Notes
 
